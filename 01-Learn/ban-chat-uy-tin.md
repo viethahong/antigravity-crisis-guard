@@ -39,4 +39,4 @@ Khủng hoảng thường sinh ra từ khoảng cách giữa **Kỳ vọng** và
 - Nếu bạn thừa nhận mình là "Người đang cố gắng mỗi ngày", những sai sót nhỏ sẽ được bao dung hơn.
 
 ---
-*Trích nguồn: Framework SAFE & 4T - Antigravity Crisis Framework.*
+*Trích nguồn: Framework SAFE & 4T.*

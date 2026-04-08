@@ -28,4 +28,4 @@
 3. **Thái độ quyết định sinh tử:** Một lời thừa nhận lỗi sai ngay từ đầu có thể cứu vãn được, nhưng sự trịch thượng sẽ đóng đinh bạn vào quan tài truyền thông.
 
 ---
-*Phân tích bởi: Antigravity Core Team*
+*Phân tích bởi: Core Maintainer Team*

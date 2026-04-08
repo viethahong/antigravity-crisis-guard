@@ -28,4 +28,4 @@ Trước sự cố, anh đã có một lượng "vốn niềm tin" rất lớn n
 3. **Sức mạnh của vốn niềm tin:** Khi bạn đã sống đủ tử tế trong quá khứ, công chúng sẽ sẵn sàng cho bạn một cơ hội để sửa lỗi.
 
 ---
-*Phân tích bởi: Antigravity Core Team*
+*Phân tích bởi: Core Maintainer Team*

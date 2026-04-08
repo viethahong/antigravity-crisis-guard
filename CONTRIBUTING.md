@@ -1,6 +1,6 @@
 # Hướng dẫn đóng góp (Contributing Guidelines)
 
-Chào mừng bạn đến với cộng đồng **Antigravity Crisis Guard**! Sự đóng góp của bạn giúp hệ thống này trở nên thực tế và hữu ích hơn cho mọi người.
+Chào mừng bạn đến với cộng đồng **Open Crisis Framework**! Sự đóng góp của bạn giúp hệ thống này trở nên thực tế và hữu ích hơn cho mọi người.
 
 ## 🛡️ Quy tắc ứng xử (Code of Conduct)
 
